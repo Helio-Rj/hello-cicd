@@ -1,5 +1,5 @@
 def hello():
-    return "Hello, World!"
+    return "Hello, CI/CD Training!"
 
 if __name__ == "__main__":
     print(hello())
